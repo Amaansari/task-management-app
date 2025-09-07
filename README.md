@@ -64,8 +64,8 @@ VITE_API_URL=http://localhost:5000
 
 ## 🌐 Deployment
 
-- **Frontend (Vercel):** [Live Demo](https://your-frontend.vercel.app)  
-- **Backend (Render/Heroku):** [API Link](https://your-backend.onrender.com)  
+- **Frontend (Vercel):** [Live Demo](https://task-management-app-amber-pi.vercel.app/)  
+- **Backend (Render):** [API Link](https://task-management-app-7209.onrender.com)  
 
 **Deployment Setup:**  
 - Frontend deployed from `/client` folder.  
